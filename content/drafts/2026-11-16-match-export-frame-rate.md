@@ -3,7 +3,8 @@
 **Topic:** Match your export frame rate to the footage  
 **Status:** DRAFT ONLY — not approved, queued, scheduled or published  
 **Brand:** JK Creator Lab  
-**Channels prepared:** Instagram carousel and Telegram text post  
+**Channels prepared:** Telegram text post and Instagram carousel draft  
+**Instagram destination:** UNVERIFIED. Metricool currently returns only `@j.k._knowledge`; this is not assumed to be a separate JK Creator Lab Instagram account. Do not assign or schedule the carousel until the brand-to-account mapping is confirmed.  
 **Audience:** Mobile creators and gaming-video editors  
 **Language:** English
 
@@ -66,13 +67,13 @@ What frame rate do you usually record in — 30 or 60 FPS?
 Create a clean five-slide 4:5 carousel. Use a simple timeline/settings motif and a side-by-side 30 FPS / 60 FPS label. Keep the text large, use one idea per slide, and do not show fake editor settings or claim that every app exposes identical controls. Use original interface-neutral graphics or screenshots from an editor the creator is authorized to show.
 
 ## Timing recommendation (not a schedule)
-- Instagram: Wednesday, 18 November 2026 at 10:00 IST is the strongest returned Metricool slot in the next week (score 6,506); Friday, 20 November at 10:00 IST is higher (score 6,734) if the draft is not ready by Wednesday.
+- Instagram: Friday, 20 November 2026 at 10:00 IST is the strongest returned Metricool slot in the next week (score 6,734); Wednesday, 18 November at 10:00 IST is the next strongest (score 6,506). These are historical activity signals, not guarantees.
 - Telegram: no reliable audience-time analytics were returned. Use only the configured publisher slot after explicit approval and readiness checks.
 
 ## Readiness checklist
 - [ ] Final carousel artwork created and reviewed on a phone
 - [ ] Telegram text reviewed for accuracy and formatting
-- [ ] Destination confirmed for each platform
+- [ ] Confirm whether `@j.k._knowledge` is the intended Instagram destination or identify the separate JK Creator Lab account
 - [ ] Explicit approval/ready status added in the content workflow
 - [ ] Publish time confirmed
 - [ ] Rights for any screenshots, gameplay clips or music verified
